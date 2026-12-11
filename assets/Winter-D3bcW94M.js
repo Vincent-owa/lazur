@@ -1,0 +1,1 @@
+import{t as e}from"./Collection-DmUv1mk8.js";import{o as t}from"./motion-BXbp1thg.js";var n=t();function r(){return(0,n.jsx)(e,{kind:`zima`})}export{r as default};
